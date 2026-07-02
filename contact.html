@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Café Douceur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">
+                <h2 class="logo-text">☕ Café Douceur</h2>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-items">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-items">
+                    <a href="menu.html" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-items">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title " style="color: #fefefe;">Contactez-nous</h1>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 3rem;">
+            <div class="intro-section">
+                <h3 style="color: #874a1f; margin-bottom: 1rem; font-size: 1.3rem;">📍 Nos Coordonnées</h3>
+                <p><strong>Adresse:</strong><br>En face de l'école ESGIS- Avédji<br>Lomé, Togo</p>
+                <p style="margin-top: 1rem;"><strong>Téléphone:</strong><br>+228 91 96 06 56 <br> +288 98 49 12 92 </p>
+                <p style="margin-top: 1rem;"><strong>Email:</strong><br>contact@cafedouceur.tg</p>
+                <p style="margin-top: 1rem;"><strong>Horaires:</strong><br>Lundi - Dimanche: 8h - 20h</p>
+            </div>
+
+            <div class="contact-section">
+                <h3 style="color: #6f4e37; margin-bottom: 1.5rem; font-size: 1.3rem;">Envoyez-nous un message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom Complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn-primary">Envoyer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="intro-section">
+            <h3 style="color: #6f4e37; margin-bottom: 1rem; font-size: 1.3rem;">💝 Réservations pour Événements</h3>
+            <p>Vous organisez un événement ? Le Café Douceur offre un cadre chaleureux et accueillant pour vos réunions, anniversaires ou rencontres.</p>
+            <p style="margin-top: 1rem;">Contactez-nous pour discuter de vos besoins spécifiques et obtenir un devis personnalisé.</p>
+            <a href="https://wa.me/22891960656" target="_blank" class="btn-primary">Contactez-nous sur WhatsApp</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <div>
+                <h4>☕ Café Douceur</h4>
+                <p>Le meilleur café de Lomé</p>
+            </div>
+            <div>
+                <h4>Horaires</h4>
+                <p>Tous les jours: 8h - 20h</p>
+            </div>
+            <div>
+                <h4>Localisation</h4>
+                <p>En face de l'école ESGIS- Avédji </p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Café Douceur. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci pour votre message! Nous vous répondrons dans les plus brefs délais.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
